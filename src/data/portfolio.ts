@@ -34,12 +34,36 @@ export const projects: Project[] = [
     kind: "Spring Boot + Next.js",
     summary: "A modern, lightning-fast web client for the PaperLess PDF processing platform.",
     description:
-      "Modern, lightning-fast web client for the PaperLess PDF processing platform. Full PDF Tool Suite: Access all core PDF tools and document conversions in one place. Fully Responsive & Secure: Built with Next.js, Tailwind CSS, shadcn/ui components, and strict CSP headers.",
-    tags: ["Next.js", "Spring Boot", "JWT", "Cloudinary"],
+      "Modern, lightning-fast web client for the PaperLess PDF processing platform. Full PDF Tool Suite: Access all core PDF tools and document conversions in one place. Provide features like Split PDF, Merge PDF,Rotate PDF, Watermark PDF, Password Protect PDF, Page numbering,etc. Fully Responsive & Secure: Built with Next.js, Tailwind CSS, shadcn/ui components, and strict CSP headers.",
+    tags: ["Next.js", "Spring Boot", "Apache PDFBox", "Cloudinary"],
     github: "https://github.com/Digvijaykarande/PaperLess-frontend",
     demo: "https://paper-less-frontend.vercel.app/",
     image: "images/paperless.png",
   },
+
+  {
+    title: "School Management ERP System",
+    kind: "Next.js + Express",
+    summary: " A complete school management system with accounts, classes, attendance and reports.",
+    description:
+      " A complete school management system with accounts, classes, attendance Student live performance tracking and reports. Teachers can create accounts, add students, take attendance and generate reports. Students can view their attendance and reports. The backend is built with Express.js and MongoDB, while the frontend is built with Next.js and styled with Tailwind CSS.",
+    tags: ["Next.js", "Next.js", "Express", "Cloudinary"],
+    github: "https://github.com/Digvijaykarande/EduSphere-v2-frontend",
+    demo: "https://edu-sphere-v2-frontend.vercel.app/",
+    image: "images/eduspare.png",
+  },  
+
+  {
+    title: "Mentor Intern Progress Tracker",
+    kind: "Next.js + Express",
+    summary: " A platform for mentors and interns to track progress and share feedback.",
+    description:
+      " A platform for mentors and interns to track progress and share feedback. Mentors can create accounts, add interns, assign tasks and provide feedback. Interns can view their tasks, submit work and receive feedback. The backend is built with Express.js and MongoDB, while the frontend is built with Next.js and styled with Tailwind CSS.",
+    tags: ["Next.js", "Next.js", "Express", "Cloudinary"],
+    github: "https://github.com/Digvijaykarande/Mentorship-Platform-frontend-v2",
+    demo: "https://mentor-intern-platform.netlify.app/",
+    image: "images/mentor-project.png",
+  },  
 
   {
     title: "DevHub",
@@ -63,6 +87,19 @@ export const projects: Project[] = [
     demo: "https://hireflow2.netlify.app/jobs",
     image: "images/hireflow.png",
   },
+
+  {
+    title: "Excel Analytics Dashboard",
+    kind: "MERN",
+    summary: "Upload a spreadsheet and get charts and AI insights.",
+    description:
+      "Upload an Excel file and the app turns it into charts, graphs and summary statistics. AI-powered insights and recommendations are generated from the uploaded data.",
+    tags: ["React", "Node.js", "Express", "MongoDB"],
+    github: "https://github.com/Digvijaykarande/excel-analytics",
+    demo: "https://excel-anlytics.netlify.app/",
+    image: "images/excelapp.png",
+  },
+
   {
     title: "CivicOne",
     kind: "MERN",
@@ -85,17 +122,7 @@ export const projects: Project[] = [
     demo: "https://openchatcom.netlify.app/",
     image: "images/chatapp.png",
   },
-  {
-    title: "Excel Analytics Dashboard",
-    kind: "MERN",
-    summary: "Upload a spreadsheet and get charts and AI insights.",
-    description:
-      "Upload an Excel file and the app turns it into charts, graphs and summary statistics. AI-powered insights and recommendations are generated from the uploaded data.",
-    tags: ["React", "Node.js", "Express", "MongoDB"],
-    github: "https://github.com/Digvijaykarande/excel-analytics",
-    demo: "https://excel-anlytics.netlify.app/",
-    image: "images/excelapp.png",
-  },
+  
   {
     title: "YouTube Clone",
     kind: "Next.js",
