@@ -1,6 +1,7 @@
 import { ReactNode, useEffect, useMemo, useRef, useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { useReducedMotion } from "framer-motion";
 import { certificates, profile, projects, skillGroups } from "@/data/portfolio";
+import ParticleName from "@/components/ParticleName";
 
 const endpoints = ["/about", "/stack", "/projects", "/certificates"] as const;
 type Endpoint = (typeof endpoints)[number];
@@ -138,15 +139,8 @@ const Console = () => {
 };
 
 const Hero = () => {
-  const reduce = useReducedMotion();
-  const rise = (delay: number) => ({
-    initial: reduce ? false : { y: "108%" },
-    animate: { y: 0 },
-    transition: { duration: 0.8, delay, ease: [0.16, 1, 0.3, 1] as const },
-  });
-
   return (
-    <section id="home" className="relative flex min-h-[100svh] items-center pb-14 pt-28 lg:pb-20 lg:pt-32">
+    <section id="home" className="relative flex items-center pb-10 pt-24 lg:pb-14 lg:pt-28">
       <div className="wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-7">
           <p className="mb-6 inline-flex items-center gap-3 rounded-full border-2 px-4 py-1.5 text-[0.95rem] font-medium" style={{ borderColor: "var(--line)", background: "var(--card-surface)" }}>
@@ -154,14 +148,8 @@ const Hero = () => {
             {profile.status}, based in Pune
           </p>
 
-          <h1 className="hero-name" aria-label={profile.name}>
-            <span className="block overflow-hidden pb-[0.06em]">
-              <motion.span className="block" {...rise(0.05)}>Digvijay</motion.span>
-            </span>
-            <span className="block overflow-hidden pb-[0.06em]">
-              <motion.span className="block" style={{ color: "var(--cobalt)" }} {...rise(0.18)}>Karande</motion.span>
-            </span>
-          </h1>
+          <h1 className="sr-only">{profile.name}</h1>
+          <ParticleName lines={profile.name.split(" ")} />
 
           <p className="mt-7 max-w-[34rem] text-[1.2rem] leading-relaxed" style={{ color: "var(--slate)" }}>
             I build full-stack apps with Java, Spring Boot and React: the API, the database and the screen it all ends up on.

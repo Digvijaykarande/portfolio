@@ -26,6 +26,7 @@ export interface Project {
   github: string;
   demo: string;
   image: string;
+  personalProject:boolean;
 }
 
 export const projects: Project[] = [
@@ -33,12 +34,12 @@ export const projects: Project[] = [
     title: "PaperLess",
     kind: "Spring Boot + Next.js",
     summary: "A modern, lightning-fast web client for the PaperLess PDF processing platform.",
-    description:
-      "Modern, lightning-fast web client for the PaperLess PDF processing platform. Full PDF Tool Suite: Access all core PDF tools and document conversions in one place. Provide features like Split PDF, Merge PDF,Rotate PDF, Watermark PDF, Password Protect PDF, Page numbering,etc. Fully Responsive & Secure: Built with Next.js, Tailwind CSS, shadcn/ui components, and strict CSP headers.",
+    description: "Modern, lightning-fast web client for the PaperLess PDF processing platform. Full PDF Tool Suite: Access all core PDF tools and document conversions in one place. Provide features like Split PDF, Merge PDF,Rotate PDF, Watermark PDF, Password Protect PDF, Page numbering,etc. Fully Responsive & Secure: Built with Next.js, Tailwind CSS, shadcn/ui components, and strict CSP headers.",
     tags: ["Next.js", "Spring Boot", "Apache PDFBox", "Cloudinary"],
     github: "https://github.com/Digvijaykarande/PaperLess-frontend",
     demo: "https://paper-less-frontend.vercel.app/",
     image: "images/paperless.png",
+    personalProject: true
   },
 
   {
@@ -47,11 +48,12 @@ export const projects: Project[] = [
     summary: " A complete school management system with accounts, classes, attendance and reports.",
     description:
       " A complete school management system with accounts, classes, attendance Student live performance tracking and reports. Teachers can create accounts, add students, take attendance and generate reports. Students can view their attendance and reports. The backend is built with Express.js and MongoDB, while the frontend is built with Next.js and styled with Tailwind CSS.",
-    tags: ["Next.js", "Next.js", "Express", "Cloudinary"],
+    tags: ["Next.js", "Express", "MongoDB", "Cloudinary"],
     github: "https://github.com/Digvijaykarande/EduSphere-v2-frontend",
     demo: "https://edu-sphere-v2-frontend.vercel.app/",
     image: "images/eduspare.png",
-  },  
+    personalProject: false
+    },  
 
   {
     title: "Mentor Intern Progress Tracker",
@@ -59,11 +61,35 @@ export const projects: Project[] = [
     summary: " A platform for mentors and interns to track progress and share feedback.",
     description:
       " A platform for mentors and interns to track progress and share feedback. Mentors can create accounts, add interns, assign tasks and provide feedback. Interns can view their tasks, submit work and receive feedback. The backend is built with Express.js and MongoDB, while the frontend is built with Next.js and styled with Tailwind CSS.",
-    tags: ["Next.js", "Next.js", "Express", "Cloudinary"],
+    tags: ["Next.js", "Express", "MongoDB", "Cloudinary"],
     github: "https://github.com/Digvijaykarande/Mentorship-Platform-frontend-v2",
     demo: "https://mentor-intern-platform.netlify.app/",
     image: "images/mentor-project.png",
+    personalProject: false
   },  
+
+  {
+  title: "CodeCity",
+  kind: "Full Stack / 3D Visualization",
+  summary: "An interactive 3D visualization platform that transforms GitHub repositories into immersive cities, making codebase architecture easier to understand.",
+  description:
+    "CodeCity converts public GitHub repositories into interactive 3D cities. Folders are represented as districts and files as buildings, with building heights reflecting code metrics. Users can rotate, zoom, navigate directories, search files, and inspect source code through an immersive 3D interface.",
+  tags: [
+    "React",
+    "JavaScript",
+    "Three.js",
+    "React Three Fiber",
+    "React Three Drei",
+    "D3.js",
+    "Vite",
+    "3D Visualization",
+    "GitHub API"
+  ],
+  github: "https://github.com/Digvijaykarande/CodeCity",
+  demo: "https://digvijaykarande.github.io/CodeCity/",
+  image: "images/codecity.png",
+  personalProject: true
+},
 
   {
     title: "DevHub",
@@ -75,6 +101,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/github-clone-backend",
     demo: "https://devhub-github.netlify.app/",
     image: "images/devhub.png",
+    personalProject: true
   },
   {
     title: "HireFlow",
@@ -86,6 +113,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/HireFlow-backend",
     demo: "https://hireflow2.netlify.app/jobs",
     image: "images/hireflow.png",
+    personalProject: true
   },
 
   {
@@ -98,6 +126,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/excel-analytics",
     demo: "https://excel-anlytics.netlify.app/",
     image: "images/excelapp.png",
+    personalProject: true
   },
 
   {
@@ -110,6 +139,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/civicone2.0",
     demo: "https://civicone20.netlify.app/",
     image: "images/civicone.png",
+    personalProject: true
   },
   {
     title: "Chat App",
@@ -121,6 +151,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/openchat",
     demo: "https://openchatcom.netlify.app/",
     image: "images/chatapp.png",
+    personalProject: true
   },
   
   {
@@ -133,6 +164,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/youtube-clone",
     demo: "https://digvijaykarande.github.io/youtube-clone",
     image: "images/youtube-clone.png",
+    personalProject: true
   },
   {
     title: "IMDB Clone",
@@ -144,6 +176,7 @@ export const projects: Project[] = [
     github: "https://github.com/Digvijaykarande/movieshouse2",
     demo: "https://digvijaykarande.github.io/movieshouse2/",
     image: "images/imdb-clone.png",
+    personalProject: true
   },
 ];
 
